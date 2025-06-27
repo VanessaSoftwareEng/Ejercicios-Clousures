@@ -20,7 +20,7 @@ Este proyecto muestra 5 ejercicios prácticos de closures en JavaScript, present
 
 Puedes ver el proyecto desplegado en **GitHub Pages** aquí:
 
-👉 [Ver Demo](https://vanessa55-rgb.github.io/Entrenamiento-MOD3_SEM2/)
+👉 [Ver Demo](https://vanessa55-rgb.github.io/Ejercicios-Clousures/)
 
 ## 🚀 Cómo usarlo
 
