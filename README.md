@@ -27,7 +27,7 @@ Puedes ver el proyecto desplegado en **GitHub Pages** aquí:
 Puedes ver el proyecto ejecutándolo localmente:
 
 1. Descarga o clona este repositorio.
-👉 [Clona](https://github.com/Vanessa55-rgb/Entrenamiento-MOD3_SEM2.git)
+👉 [Clona](https://github.com/Vanessa55-rgb/Ejercicios-Clousures.git)
 2. Abre el archivo `index.html` en tu navegador.
 3. Haz clic en los botones para ver el resultado de cada ejercicio directamente en pantalla.
 4. No necesitas abrir la consola.
